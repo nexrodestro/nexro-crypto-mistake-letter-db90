@@ -21,7 +21,8 @@ const letter =
   "who you are. This cost you money; don't let it cost you your " +
   "nerve. I'm here tomorrow too.";
 
-if (letter.length !== 464 || letter.trim().length === 0) {
+const measuredLength = 464;
+if (letter.length !== measuredLength || letter.trim().length === 0) {
   throw new Error(`invalid entry: length=${letter.length}`);
 }
 
