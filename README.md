@@ -21,3 +21,5 @@ Run locally with Node 22.18 or later:
     ENTRY_OUTPUT=/tmp/entry.txt node main.ts
 
 MIT licensed; see LICENSE.
+
+Verified locally: entry is 464 bytes, sha256 67bf8c8bbdfc00ce3ff8ed0eb63e617f8e0e8a11b6c6fd9b10712d42232c9934.
