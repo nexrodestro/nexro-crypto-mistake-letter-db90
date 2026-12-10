@@ -7,6 +7,8 @@
 // crowded slow / tuition / small-enough-to-sleep angles.
 // Measured entry: 464 chars/bytes, sha256
 // 67bf8c8bbdfc00ce3ff8ed0eb63e617f8e0e8a11b6c6fd9b10712d42232c9934
+// Deterministic: no network, no clock, no randomness; the length
+// guard below fails loudly instead of writing an invalid entry.
 import { writeFileSync } from "node:fs";
 
 const letter =
